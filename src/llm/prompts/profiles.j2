@@ -1,0 +1,10 @@
+Générez un résumé concis du profil utilisateur en français.
+
+Données utilisateur :
+- Catégories préférées : {{ profile.category_scores }}
+- Nombre de vues : {{ profile.total_views }}
+- Nombre d'achats : {{ profile.total_purchases }}
+{% if profile.purchased_products %}Produits achetés : {{ profile.purchased_products }}{% endif %}
+{% if profile.viewed_products %}Produits consultés récemment : {{ profile.viewed_products[-5:] if profile.viewed_products|length > 5 else profile.viewed_products }}{% endif %}
+
+Veuillez fournir un résumé naturel en 3-4 phrases maximum.

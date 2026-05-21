@@ -1,0 +1,11 @@
+Générez une description de produit attrayante et détaillée en français pour le produit suivant :
+
+Nom : {{ product.name }}
+Catégorie : {{ product.category }}
+{% if product.subcategory %}Sous-catégorie : {{ product.subcategory }}{% endif %}
+{% if product.brand %}Marque : {{ product.brand }}{% endif %}
+{% if product.description %}Description de base : {{ product.description }}{% endif %}
+{% if product.tags %}Tags : {{ ', '.join(product.tags) }}{% endif %}
+Prix : {{ product.price }} €
+
+Veuillez fournir une description engageante qui met en avant les avantages du produit et incite à l'achat.

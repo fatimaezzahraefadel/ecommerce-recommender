@@ -1,0 +1,16 @@
+Expliquez en français pourquoi ce produit est recommandé à cet utilisateur.
+
+Utilisateur :
+{% if profile.category_scores %}Intérêts par catégorie : {{ profile.category_scores }}{% endif %}
+{% if profile.purchased_products %}Produits achetés : {{ profile.purchased_products }}{% endif %}
+{% if profile.viewed_products %}Produits consultés : {{ profile.viewed_products }}{% endif %}
+{% if profile.profile_summary %}Profil : {{ profile.profile_summary }}{% endif %}
+
+Produit recommandé :
+Nom : {{ product.name }}
+Catégorie : {{ product.category }}
+{% if product.brand %}Marque : {{ product.brand }}{% endif %}
+{% if product.enhanced_description %}Description : {{ product.enhanced_description }}{% endif %}
+{% if product.tags %}Tags : {{ ', '.join(product.tags) }}{% endif %}
+
+Veuillez fournir une explication personnalisée et convaincante en 2-3 phrases maximum. Commencez par "Nous vous suggérons ce produit car..."
